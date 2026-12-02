@@ -1,0 +1,133 @@
+cuda 2.11.0+cu130 1.0.30
+IMG_DIR = {'train': '/kaggle/input/datasets/syimykkhamdamov/an2dl2627-data/train', 'test': '/kaggle/input/datasets/syimykkhamdamov/an2dl2627-data/test'}
+DATA = /kaggle/input/datasets/syimykkhamdamov/an2dl2627-data
+dropped 333 train images (alien / blank)
+(3995, 2) (14736, 2)
+{0: 183, 1: 313, 2: 706, 3: 645, 4: 56, 5: 549, 6: 541, 7: 445, 8: 240, 9: 317}
+class weights: [1.24 0.95 0.63 0.66 2.24 0.72 0.72 0.8  1.09 0.94]
+fold 0 ep  0 loss 1.9802 acc 0.4668 mF1 0.4331 88s
+fold 0 ep  1 loss 1.4264 acc 0.7046 mF1 0.6790 22s
+fold 0 ep  2 loss 1.2112 acc 0.7935 mF1 0.7541 23s
+fold 0 ep  3 loss 1.0722 acc 0.8023 mF1 0.7669 24s
+fold 0 ep  4 loss 1.0166 acc 0.7672 mF1 0.7538 24s
+fold 0 ep  5 loss 0.9685 acc 0.7972 mF1 0.7753 23s
+fold 0 ep  6 loss 0.9317 acc 0.8135 mF1 0.7890 23s
+fold 0 ep  7 loss 0.8879 acc 0.8185 mF1 0.7861 23s
+fold 0 ep  8 loss 0.8594 acc 0.8060 mF1 0.7942 23s
+fold 0 ep  9 loss 0.8457 acc 0.8511 mF1 0.8207 23s
+fold 0 ep 10 loss 0.7949 acc 0.8248 mF1 0.7856 23s
+fold 0 ep 11 loss 0.7607 acc 0.8310 mF1 0.8144 23s
+fold 0 ep 12 loss 0.7352 acc 0.8385 mF1 0.8157 23s
+fold 0 ep 13 loss 0.7162 acc 0.8498 mF1 0.8221 23s
+fold 0 ep 14 loss 0.6852 acc 0.8335 mF1 0.8064 23s
+fold 0 ep 15 loss 0.6770 acc 0.8473 mF1 0.8212 23s
+fold 0 ep 16 loss 0.6658 acc 0.8423 mF1 0.8154 23s
+fold 0 ep 17 loss 0.6601 acc 0.8461 mF1 0.8203 23s
+fold 0 ep 18 loss 0.6568 acc 0.8448 mF1 0.8197 23s
+fold 0 ep 19 loss 0.6540 acc 0.8473 mF1 0.8218 23s
+== fold 0 TTA: acc 0.8511 mF1 0.8258
+fold 1 ep  0 loss 1.9582 acc 0.5156 mF1 0.4700 24s
+fold 1 ep  1 loss 1.3703 acc 0.6896 mF1 0.6442 23s
+fold 1 ep  2 loss 1.1688 acc 0.7710 mF1 0.7373 23s
+fold 1 ep  3 loss 1.0495 acc 0.7797 mF1 0.7521 23s
+fold 1 ep  4 loss 1.0079 acc 0.7872 mF1 0.7552 23s
+fold 1 ep  5 loss 0.9790 acc 0.8223 mF1 0.7863 23s
+fold 1 ep  6 loss 0.9355 acc 0.8085 mF1 0.7798 23s
+fold 1 ep  7 loss 0.8894 acc 0.8098 mF1 0.7895 24s
+fold 1 ep  8 loss 0.8581 acc 0.8198 mF1 0.7834 24s
+fold 1 ep  9 loss 0.8228 acc 0.8385 mF1 0.8248 23s
+fold 1 ep 10 loss 0.8054 acc 0.8123 mF1 0.7686 23s
+fold 1 ep 11 loss 0.7676 acc 0.8310 mF1 0.7942 23s
+fold 1 ep 12 loss 0.7243 acc 0.8260 mF1 0.8084 23s
+fold 1 ep 13 loss 0.7058 acc 0.8373 mF1 0.8187 23s
+fold 1 ep 14 loss 0.6956 acc 0.8436 mF1 0.8215 23s
+fold 1 ep 15 loss 0.6753 acc 0.8436 mF1 0.8233 23s
+fold 1 ep 16 loss 0.6657 acc 0.8385 mF1 0.8190 23s
+fold 1 ep 17 loss 0.6572 acc 0.8398 mF1 0.8253 23s
+fold 1 ep 18 loss 0.6540 acc 0.8411 mF1 0.8264 23s
+fold 1 ep 19 loss 0.6531 acc 0.8398 mF1 0.8246 23s
+== fold 1 TTA: acc 0.8598 mF1 0.8513
+fold 2 ep  0 loss 2.0748 acc 0.4631 mF1 0.4432 24s
+fold 2 ep  1 loss 1.4271 acc 0.7359 mF1 0.7237 23s
+fold 2 ep  2 loss 1.1966 acc 0.7935 mF1 0.7598 23s
+fold 2 ep  3 loss 1.0785 acc 0.7534 mF1 0.7222 23s
+fold 2 ep  4 loss 1.0259 acc 0.8060 mF1 0.7748 23s
+fold 2 ep  5 loss 0.9693 acc 0.8160 mF1 0.7918 23s
+fold 2 ep  6 loss 0.9505 acc 0.8110 mF1 0.7819 23s
+fold 2 ep  7 loss 0.8922 acc 0.8273 mF1 0.7995 23s
+fold 2 ep  8 loss 0.8608 acc 0.8273 mF1 0.8003 23s
+fold 2 ep  9 loss 0.8293 acc 0.8123 mF1 0.7740 23s
+fold 2 ep 10 loss 0.7834 acc 0.8323 mF1 0.8035 23s
+fold 2 ep 11 loss 0.7589 acc 0.8273 mF1 0.8068 23s
+fold 2 ep 12 loss 0.7408 acc 0.8285 mF1 0.7974 23s
+fold 2 ep 13 loss 0.7225 acc 0.8323 mF1 0.8157 23s
+fold 2 ep 14 loss 0.7017 acc 0.8411 mF1 0.8265 23s
+fold 2 ep 15 loss 0.6861 acc 0.8360 mF1 0.8170 23s
+fold 2 ep 16 loss 0.6756 acc 0.8423 mF1 0.8262 23s
+fold 2 ep 17 loss 0.6649 acc 0.8423 mF1 0.8268 23s
+fold 2 ep 18 loss 0.6637 acc 0.8448 mF1 0.8282 23s
+fold 2 ep 19 loss 0.6617 acc 0.8461 mF1 0.8293 23s
+== fold 2 TTA: acc 0.8598 mF1 0.8377
+fold 3 ep  0 loss 2.0322 acc 0.4919 mF1 0.4839 24s
+fold 3 ep  1 loss 1.4745 acc 0.7084 mF1 0.6978 23s
+fold 3 ep  2 loss 1.1972 acc 0.7660 mF1 0.7186 23s
+fold 3 ep  3 loss 1.0603 acc 0.7635 mF1 0.7301 23s
+fold 3 ep  4 loss 1.0100 acc 0.8198 mF1 0.7925 23s
+fold 3 ep  5 loss 0.9497 acc 0.8010 mF1 0.7661 24s
+fold 3 ep  6 loss 0.9384 acc 0.7747 mF1 0.7450 23s
+fold 3 ep  7 loss 0.9063 acc 0.8010 mF1 0.7637 23s
+fold 3 ep  8 loss 0.8679 acc 0.7847 mF1 0.7414 23s
+fold 3 ep  9 loss 0.8204 acc 0.8285 mF1 0.7989 23s
+fold 3 ep 10 loss 0.8020 acc 0.8273 mF1 0.7951 23s
+fold 3 ep 11 loss 0.7719 acc 0.8148 mF1 0.7820 23s
+fold 3 ep 12 loss 0.7396 acc 0.8285 mF1 0.8053 23s
+fold 3 ep 13 loss 0.7214 acc 0.8160 mF1 0.7865 23s
+fold 3 ep 14 loss 0.7064 acc 0.8411 mF1 0.8045 23s
+fold 3 ep 15 loss 0.6837 acc 0.8411 mF1 0.8149 23s
+fold 3 ep 16 loss 0.6707 acc 0.8436 mF1 0.8193 23s
+fold 3 ep 17 loss 0.6655 acc 0.8373 mF1 0.8151 23s
+fold 3 ep 18 loss 0.6603 acc 0.8385 mF1 0.8160 23s
+fold 3 ep 19 loss 0.6550 acc 0.8385 mF1 0.8160 23s
+== fold 3 TTA: acc 0.8511 mF1 0.8269
+fold 4 ep  0 loss 1.9610 acc 0.5519 mF1 0.5080 24s
+fold 4 ep  1 loss 1.4282 acc 0.6884 mF1 0.6664 23s
+fold 4 ep  2 loss 1.1876 acc 0.7672 mF1 0.7104 23s
+fold 4 ep  3 loss 1.0913 acc 0.8123 mF1 0.7602 23s
+fold 4 ep  4 loss 1.0190 acc 0.8098 mF1 0.7539 23s
+fold 4 ep  5 loss 0.9803 acc 0.8248 mF1 0.7788 23s
+fold 4 ep  6 loss 0.9324 acc 0.8110 mF1 0.7745 23s
+fold 4 ep  7 loss 0.9089 acc 0.8473 mF1 0.8018 23s
+fold 4 ep  8 loss 0.8595 acc 0.8436 mF1 0.8263 23s
+fold 4 ep  9 loss 0.8233 acc 0.8486 mF1 0.8176 23s
+fold 4 ep 10 loss 0.7987 acc 0.8473 mF1 0.8228 23s
+fold 4 ep 11 loss 0.7602 acc 0.8373 mF1 0.8072 23s
+fold 4 ep 12 loss 0.7354 acc 0.8398 mF1 0.8098 23s
+fold 4 ep 13 loss 0.7190 acc 0.8235 mF1 0.8059 23s
+fold 4 ep 14 loss 0.6990 acc 0.8448 mF1 0.8131 23s
+fold 4 ep 15 loss 0.6815 acc 0.8436 mF1 0.8162 23s
+fold 4 ep 16 loss 0.6676 acc 0.8548 mF1 0.8271 23s
+fold 4 ep 17 loss 0.6623 acc 0.8573 mF1 0.8279 23s
+fold 4 ep 18 loss 0.6610 acc 0.8548 mF1 0.8265 23s
+fold 4 ep 19 loss 0.6595 acc 0.8548 mF1 0.8265 23s
+== fold 4 TTA: acc 0.8561 mF1 0.8192
+CV  acc 0.8556  macro-F1 0.8313
+per-class F1: [0.506 0.887 0.936 0.938 0.835 0.814 0.788 0.739 0.933 0.934]
+[[ 78   8  11  22   7  10   2  39   0   6]
+ [  4 283   8   3   0   4   0   9   0   2]
+ [  3   7 668   1   0   7  16   3   0   1]
+ [  2   6   1 618   3   5   4   5   0   1]
+ [  2   0   0   2  48   0   0   0   2   2]
+ [  5   6   7  13   0 443  48  26   0   1]
+ [  2   2  23  11   0  41 425  36   1   0]
+ [ 26  10   2   2   1  23  42 333   4   2]
+ [  1   2   0   0   0   1   0   4 223   9]
+ [  2   1   1   0   0   5   0   1   8 299]]
+{0: 791, 1: 1487, 2: 2249, 3: 1736, 4: 385, 5: 1577, 6: 1179, 7: 2643, 8: 1172, 9: 1517}
+share of predicted classes 2/3/5/6 by raw test background level:
+              n  share_2356
+(0, 25]    1693       0.450
+(25, 30]   2892       0.459
+(30, 36]   8723       0.454
+(36, 45]    918       0.486
+(45, 55]    381       0.488
+(55, 256]   129       0.488
