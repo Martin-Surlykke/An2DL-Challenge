@@ -12,6 +12,7 @@ This folder contains the executed Jupyter notebooks corresponding to the data cl
 | `E02_ANN2DL_Challenge_ResNet.ipynb` | **Baseline From-Scratch Architecture (Section 3.2 — E02):** Implements and trains a 29-layer pre-activation bottleneck ResNet (`ResNet-29v2`) from scratch on an 85/15 stratified split with geometric augmentations, learning rate scheduling, and early stopping. |
 | `E07a-final-an2dl-convnext-robust.ipynb` | **Test-Shift Robust ConvNeXt-Small (Section 3.5 — E05):** Trains ConvNeXt-Small ($320 \times 320$) with per-channel gain and background-offset augmentations to handle test-set colour/noise shifts (`0.8485` public LB weighted F1). |
 | `E07b-final-an2dl-convnext-pl.ipynb` | **Pseudo-Label Student & Final Ensemble (Sections 3.6–3.7 — E06–E07):** Trains a student model using near-duplicate stratified group folds and confident E05 pseudo-labels (`0.8502` LB), and averages probabilities ($0.5 / 0.5$) with the robust model for the final submission (`0.8523` LB). |
+| `E04-an2dl-galaxy-abl-norm-f0_2.ipynb` | **Background Handling Ablation — `norm` Variant (Section 3.4 — E04):** Evaluates Fold 0 of ConvNeXt-Tiny ($256 \times 256$) with background level normalization and noise smoothing (`bg_mode='norm'`), achieving `0.8536` CV accuracy (`0.8336` macro F1) and confirming that raw images generalize better on the leaderboard. |
 
 ## Reproduction Notes
 * **Environment:** Executed on Kaggle / Google Colab T4 GPUs using Python 3, TensorFlow/Keras, and PyTorch (`timm`, `torchvision`).
