@@ -10,4 +10,6 @@ Final submission = 0.5 · robust model probs + 0.5 · pseudo-label student probs
 
 \* robust-model CV used plain folds; near-duplicate train images (`dup_groups.csv`, 240 groups) inflate it. Group folds (StratifiedGroupKFold) give the honest number (~0.842 for the earlier model).
 
+Full write-up: [REPORT.md](REPORT.md).
+
 Why: test is colour/noise shifted vs train (~16% colour casts, ~19% background shift), so we augment for that, drop "alien face" junk, and fold by duplicate group.
